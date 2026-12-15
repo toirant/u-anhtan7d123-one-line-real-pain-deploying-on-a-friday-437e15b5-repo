@@ -20,3 +20,5 @@ OUTPUT_DIR=/tmp/out python3 main.py && cat /tmp/out/entry.txt
 ## License
 
 MIT
+
+Bounty: https://make.fun/bounty/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5
